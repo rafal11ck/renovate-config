@@ -55,4 +55,7 @@
       '/(^|/)[\\w-]*requirements(-\\w+)?\\.(txt|pip)(?:\\.j2)?$/',
     ],
   },
+  nix: {
+    enabled: true
+  },
 }
