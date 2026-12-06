@@ -12,8 +12,10 @@
     'github>rafal11ck/renovate-config//.renovate/labels.json5',
     'github>rafal11ck/renovate-config//.renovate/semanticCommits.json5',
   ],
-  dependencyDashboard: true,
-  dependencyDashboardTitle: 'Renovate Dashboard 🤖',
+  dependencyDashboard: {
+    enabled: true,
+    title: 'Renovate Dashboard 🤖',
+  },
   suppressNotifications: [
     'prEditedNotification',
     'prIgnoreNotification',
@@ -26,6 +28,6 @@
     '**/*.sops.*',
   ],
   nix: {
-    enabled: true
+    enabled: true,
   },
 }
